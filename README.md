@@ -1,7 +1,4 @@
-<img width="1431" height="1708" alt="Image" src="https://github.com/user-attachments/assets/03ee3997-104c-47ef-9434-fc42a6fceccb" />
-
-please do not drag me into your personal dramas, people do make mistakes but i dont mind if theyre actively trying to be better and heal.
-<!--
+<img width="736" height="535" alt="19fd19014ac9213847ac0a228aefbf0f" src="https://github.com/user-attachments/assets/0f3475c4-00ef-4bad-bd43-fbf52c807321" />
 **demoIitionIovers/demoIitionIovers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
